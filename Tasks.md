@@ -3,12 +3,11 @@
 #Backend
 - DB CRUD (Create, Read, Update, Delete)
   class Student(Base)
-  class fees - Mahitha
+  class fees (Mahitha)
 - CSV way of importing and exporting data
-  Student - Lalitha
-  Fees - Mahitha
-- Handle REST API
-  Kusumitha
+  Student  (Lalitha)
+  Fees  (Mahitha)
+- Handle REST API (Kusumitha)
 
 #REST api verbs
 GET -> Read
