@@ -5,8 +5,12 @@
 - CSV way of importing and exporting data
 
 #Frontend
-UI via React for 
+Change the current tkinter UI to React
 > CRUD
 >>  create a student and also class fees
 
 > Search (and update fees)
+
+#Localhost
+Listen on any:8080
+https://pythonbasics.org/webserver/
