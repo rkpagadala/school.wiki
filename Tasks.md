@@ -5,6 +5,8 @@
 - CSV way of importing and exporting data
 
 #Frontend
-- CRUD via React
-  create a student and also class fees
-- Search (and update fees)
+UI via React for 
+> CRUD
+>>  create a student and also class fees
+
+> Search (and update fees)
